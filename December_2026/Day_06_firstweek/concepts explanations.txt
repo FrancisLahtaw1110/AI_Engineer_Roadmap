@@ -1,0 +1,78 @@
+# Descriptive statistics: summarising existing data.
+# Inferential statistics: using a sample to make conclusions about a larger population.
+
+Mean
+# Mean = Sum of all values / numbers of values
+'''durations = [10, 20, 30, 40, 50]
+
+total = sum(durations)
+count = len(durations)
+mean = total / count
+print("Mean:", mean)'''
+
+Median
+# Median is the middle value after arranging numbers in ascending order.
+# numbers = [10, 30, 20, 50, 40] 
+# sort them [10, 20, 30, 40, 50]
+# median = 30
+# What if there are even numbers of values? 
+# [10, 20, 30, 40] median = (20 + 30)/2 =25
+'''numbers = [10, 30, 20, 50, 40]
+numbers.sort()
+count = len(numbers)
+middle = count // 2
+median = numbers[middle]
+print("Median:", median)'''
+
+Mode
+Mode is the value that appears most frequently.
+numbers = [10, 20, 20, 30, 40, 20, 50]
+mode = 20
+Python provides a built-in module called statistics.
+
+import statistics
+numbers = [10, 20, 20, 30, 40, 20, 50]
+result = statistics.mode(numbers)
+print("Mode:", result)
+
+Range
+Range measures the difference between 
+the largest and smallest values.
+Range = max - min
+numbers = [10, 20, 30, 40, 50]
+range = 50 - 10 = 40
+
+numbers = [10, 20, 30, 40, 50]
+result = max(numbers) - min(numbers)
+print("Range:", result)
+
+populationVariance
+Variance measures 
+how far data values are spread around the mean.
+𝛔^2 = (Σ(N -- i=1) (x(i) - 𝝁)^2) / N
+
+Symbol	Meaning
+x(i)	Individual data value
+𝝁	Mean
+N	Number of values
+𝛔^2	Population variance
+Σ	Add all the values
+
+Step 1: Subtract the mean with all numbers
+10 - 20 = -10
+20 - 20 = 0
+30 - 20 = 10
+Step 2: Square the differences.
+(-10)² = 100
+0² = 0
+10² = 100
+Step 3: Calculate the average.
+Variance = 𝛔^2 =(100+0+100)/3 = 66.67
+
+ Standard deviation
+ Standard deviation is the square root of variance.
+ 𝛔 = square root(𝛔^2) = square root(66.67) = 8,16
+ It tells us how spread out the values are, 
+ using the same units as the original data.
+For example, if video processing times have 
+a high standard deviation, processing times are inconsistent.

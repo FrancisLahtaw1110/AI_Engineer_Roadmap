@@ -1,0 +1,4 @@
+Hello, AI Engineer!
+Hi, Francis
+Welcome to Day 5!
+Learning Python File Handling

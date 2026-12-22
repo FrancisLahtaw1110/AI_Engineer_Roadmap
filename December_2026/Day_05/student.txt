@@ -1,0 +1,4 @@
+===== STUDENT INFORMATION =====
+Name: Francis
+University: Thammasat University
+Goal: Become an AI Engineer
