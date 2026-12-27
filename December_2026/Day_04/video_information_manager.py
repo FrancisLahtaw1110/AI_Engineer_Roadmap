@@ -19,6 +19,7 @@ videos = [
     }
 ]
 print("")
+# %%
 def display_title(title):
     print("*"*len(title))
     print(title)
@@ -48,7 +49,10 @@ def filter_videos_by_language(videos,language):
     for video in videos:
         if video["language"] == language:
              vds.append(video)
-    return vds
+    for video in vds:
+            print("")
+            for key,value in video.items():
+                print(f"{key} : {value}")
 
 def main():
     display_title("VIDEO INFORMATION MANAGER")

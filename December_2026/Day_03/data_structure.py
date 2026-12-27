@@ -33,8 +33,8 @@ for key, value in student.items():
     print(key, ":", value)'''
 
 # Exercise 1 - Create and access a list
-programming_languages = ["Python", "Java", "JavaScript", "SQL", "C++"]
-'''print(programming_languages)
+'''programming_languages = ["Python", "Java", "JavaScript", "SQL", "C++"]
+print(programming_languages)
 print(programming_languages[0])
 print(programming_languages[-1])
 print(len(programming_languages))

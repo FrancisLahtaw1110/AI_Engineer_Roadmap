@@ -1,3 +1,4 @@
+# %% First test
 def say_hello():
     print("Hello, Francis!")
     print("Welcome to Python.")
