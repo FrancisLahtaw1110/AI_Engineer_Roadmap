@@ -98,7 +98,7 @@ import csv
 
 def load_csv_data():
 
-    raw_path = input("Enter CSV file path: ").strip().strip('"')
+    raw_path = input("Enter CSV file path: ").strip().strip("'")
 
     file_name = Path(raw_path).expanduser()
 
